@@ -1,0 +1,65 @@
+MitoCarta3.0_MitoPathways	Dominant_Direction	Hit_Count	Pathway_Total_Genes	P_value	FDR	Genes
+OXPHOS > OXPHOS assembly factors	DOWN	8	67	2.15674906014072e-05	0.00295474621239279	Taco1, Atpaf1, Cmc2, Bcs1l, Coa5, Dmac2, Cox10, Smim20
+OXPHOS > Complex IV > CIV assembly factors	DOWN	5	29	0.000134056274982289	0.00918285483628676	Taco1, Cmc2, Coa5, Cox10, Smim20
+Mitochondrial central dogma > Translation > Mitochondrial ribosome	DOWN	6	83	0.00335285979192993	0.153113930498133	Mrpl18, Mrpl19, Mrpl34, Mrps11, Mrps25, Mrps24
+Metabolism > Detoxification > Xenobiotic metabolism	DOWN	3	23	0.00725603777950546	0.248519293948062	Akr1b10, Bphl, Abhd10
+Mitochondrial dynamics and surveillance > Fusion	DOWN	2	9	0.0101328078189503	0.275600875334771	Miga2, Opa1
+Small molecule transport > SLC25A family	DOWN	4	51	0.0120701113285301	0.275600875334771	Slc25a15, Slc25a19, Slc25a23, Slc25a35
+Signaling > Calcium homeostasis > EF hand proteins	DOWN	2	11	0.0151274144602313	0.296065111578813	Slc25a23, Rhot2
+Metabolism > Vitamin metabolism > Vitamin B1 metabolism	DOWN	1	1	0.0174970918960842	0.299637698720441	Slc25a19
+Metabolism > Metals and cofactors > Coenzyme Q metabolism	DOWN	2	13	0.0209653004621765	0.319138462590909	Pdss2, Coq5
+Small molecule transport	DOWN	2	15	0.0275822799246331	0.341693502393177	Mrs2, Slc30a9
+Metabolism > Metals and cofactors > Heme synthesis and processing	DOWN	2	16	0.0311638104003178	0.341693502393177	Hccs, Cox10
+Mitochondrial central dogma > Translation > Translation factors	DOWN	2	16	0.0311638104003178	0.341693502393177	Taco1, Hemk1
+Metabolism > Nucleotide metabolism	DOWN	1	2	0.0346888688252442	0.341693502393177	Antkmt
+Mitochondrial central dogma > mtRNA metabolism > mt-rRNA modifications	DOWN	2	17	0.0349175841861641	0.341693502393177	Trmt2b, Mrm2
+OXPHOS > Complex I > CI subunits	DOWN	3	43	0.0391753641396228	0.357801659141888	Ndufb2, Ndufv3, Ndufa13
+Metabolism > Lipid metabolism > Fatty acid oxidation	DOWN	3	45	0.0439218350938684	0.376080712991249	Hadh, Acot11, Mcee
+Metabolism > Vitamin metabolism > Vitamin B2 metabolism	DOWN	1	3	0.0515806438302899	0.392586011374984	Flad1
+OXPHOS > Cytochrome C	DOWN	1	3	0.0515806438302899	0.392586011374984	Hccs
+Mitochondrial central dogma > Translation > mt-tRNA synthetases	DOWN	2	22	0.0560287141604574	0.395823863873053	Qrsl1, Sars2
+Metabolism > Metals and cofactors > Fe-S cluster biosynthesis	DOWN	2	23	0.0606737309586432	0.395823863873053	Bola3, Glrx5
+Metabolism > Nucleotide metabolism > Nucleotide synthesis and processing	DOWN	2	23	0.0606737309586432	0.395823863873053	Dhodh, Nme6
+Mitochondrial central dogma > mtRNA metabolism > mt-tRNA modifications	UP	2	21	0.0612496321942843	1	Nsun2, Trmt1
+Metabolism > Carbohydrate metabolism > Propanoate metabolism	DOWN	1	4	0.0681776377503668	0.40610158138262	Mcee
+Mitochondrial dynamics and surveillance > Cristae formation	DOWN	1	4	0.0681776377503668	0.40610158138262	Opa1
+Metabolism > Vitamin metabolism > Vitamin A metabolism	DOWN	1	5	0.0844849808166903	0.432020678352342	Akr1b10
+OXPHOS > Complex V > CV assembly factors	DOWN	1	5	0.0844849808166903	0.432020678352342	Atpaf1
+Mitochondrial central dogma > mtRNA metabolism > mtRNA granules	DOWN	2	28	0.0856829780588772	0.432020678352342	Fastkd1, Mrm2
+Metabolism > Metals and cofactors > Molybdenum cofactor synthesis and proteins	UP	1	5	0.0928106532193421	1	Mocs1
+Metabolism > Amino acid metabolism > GABA metabolism	DOWN	1	6	0.100507714220732	0.432020678352342	Aldh5a1
+Metabolism > Carbohydrate metabolism	DOWN	1	6	0.100507714220732	0.432020678352342	Rpia
+OXPHOS > Complex III > CIII assembly factors	DOWN	1	6	0.100507714220732	0.432020678352342	Bcs1l
+Protein import, sorting and homeostasis > Protein import and sorting > Import motor	DOWN	1	6	0.100507714220732	0.432020678352342	Dnajc15
+Signaling > Calcium homeostasis > Mitochondrial permeability transition pore	DOWN	1	6	0.100507714220732	0.432020678352342	Ppif
+Metabolism > Metals and cofactors > Fe-S-containing proteins	DOWN	2	31	0.101920578545901	0.432020678352342	Bola3, Glrx5
+OXPHOS > OXPHOS subunits	DOWN	4	102	0.104063375077571	0.432020678352342	Hccs, Ndufb2, Ndufv3, Ndufa13
+Mitochondrial dynamics and surveillance > Cristae formation > MICOS complex	DOWN	1	7	0.116250791655345	0.455038813050921	Micos10
+Mitochondrial dynamics and surveillance > Trafficking	DOWN	1	7	0.116250791655345	0.455038813050921	Rhot2
+Metabolism > Amino acid metabolism > Urea cycle	DOWN	1	8	0.13171908082928	0.501264279822539	Slc25a15
+Metabolism > Nucleotide metabolism > Nucleotide import	DOWN	1	9	0.146917364955571	0.503191974972832	Slc25a23
+Mitochondrial central dogma > mtRNA metabolism > Transcription	DOWN	1	9	0.146917364955571	0.503191974972832	Mtres1
+Mitochondrial central dogma > Translation	DOWN	1	9	0.146917364955571	0.503191974972832	Mtres1
+Protein import, sorting and homeostasis > Protein import and sorting > TOM	DOWN	1	9	0.146917364955571	0.503191974972832	Tomm40l
+Metabolism > Electron carriers > Q-linked reactions, other	DOWN	1	11	0.176522637189615	0.589843934023835	Dhodh
+Signaling	DOWN	1	12	0.190938782283187	0.622824123161824	Mrs2
+Metabolism > Metals and cofactors > NAD biosynthesis and metabolism	DOWN	1	13	0.205103239101605	0.624425416820441	Sirt5
+Mitochondrial central dogma > mtRNA metabolism > Polycistronic mtRNA processing	DOWN	1	13	0.205103239101605	0.624425416820441	Fastkd1
+Mitochondrial dynamics and surveillance > Organelle contact sites	DOWN	1	13	0.205103239101605	0.624425416820441	Miga2
+Metabolism > Lipid metabolism > Cholesterol, bile acid, steroid synthesis	DOWN	1	14	0.219020389821054	0.652299856640964	Dhrs1
+Metabolism > Metals and cofactors > NAD biosynthesis and metabolism	UP	1	13	0.223765204691017	1	Noct
+Metabolism > Carbohydrate metabolism > TCA-associated	DOWN	1	15	0.232694540527941	0.664149001090164	L2hgdh
+Mitochondrial dynamics and surveillance > Fission	DOWN	1	15	0.232694540527941	0.664149001090164	Mtfp1
+Metabolism > Amino acid metabolism > Lysine metabolism	DOWN	1	16	0.246129922536449	0.67439598774987	Hadh
+Metabolism > Carbohydrate metabolism > Pyruvate metabolism	DOWN	1	16	0.246129922536449	0.67439598774987	Dlat
+Mitochondrial central dogma > mtRNA metabolism > mtRNA stability and decay	DOWN	1	17	0.259330693683342	0.69663343205133	Fastkd1
+Mitochondrial dynamics and surveillance > Autophagy	UP	1	18	0.295851736034497	1	Nbr1
+Metabolism > Carbohydrate metabolism > TCA cycle	DOWN	1	20	0.297565844728557	0.78397155245793	Idh3a
+Mitochondrial central dogma > mtRNA metabolism > mt-tRNA modifications	DOWN	1	21	0.309868325324957	0.786147417954058	Trmt2b
+OXPHOS > Complex I > CI assembly factors	DOWN	1	21	0.309868325324957	0.786147417954058	Dmac2
+Metabolism > Lipid metabolism	DOWN	1	24	0.34550139345712	0.830415629888166	Acot7
+Metabolism > Lipid metabolism > Phospholipid metabolism	DOWN	1	24	0.34550139345712	0.830415629888166	Chpt1
+Mitochondrial central dogma > Translation > Mitochondrial ribosome assembly	DOWN	1	24	0.34550139345712	0.830415629888166	Mrm2
+Metabolism > Lipid metabolism	UP	1	24	0.373594397419916	1	Acot9
+Protein import, sorting and homeostasis > Protein homeostasis > Proteases	DOWN	1	29	0.400858842453457	0.946856231312477	Afg1l
+Metabolism > Detoxification > ROS and glutathione metabolism	UP	1	27	0.409192783045706	1	Sod1
